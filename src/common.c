@@ -2,6 +2,7 @@
 #include <pxbase/common.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <sys/types.h>
 
 void pxbase_usage_exit(const char *string)
 {
