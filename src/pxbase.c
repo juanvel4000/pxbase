@@ -92,14 +92,13 @@ int main(int argc, char **argv)
     name = (basename)(argv[0]);
     if (strcmp(name, "pxbase") == 0) {
         if (argc < 2) {
-            fprintf(stderr, "usage: pxbase applet\n");
-            fprintf(stderr, "try 'pxbase -l' for a list of applets\n");
+            fprintf(stderr, "usage: pxbase [-l] applet\n");
             return EXIT_FAILURE;
         }
 
         if (argc == 2 && strcmp(argv[1], "-l") == 0) {
             for (e = applets; e->name != NULL; e++)
-                printf("%s\n", e->name);
+                puts(e->name);
             return EXIT_SUCCESS;
         }
 

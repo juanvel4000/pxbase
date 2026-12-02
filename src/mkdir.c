@@ -62,34 +62,6 @@ static int mkdir_p(const char *path, int has_mode, mode_t mode)
     return 0;
 }
 
-static int parse_mode(const char *s, mode_t *out)
-{
-    char *end;
-    long value;
-
-    errno = 0;
-    value = strtol(s, &end, 8);
-
-    if (errno == ERANGE)
-        return -1;
-
-    if (end == s)
-        return -1;
-
-    if (*end != '\0')
-        return -1;
-
-    if (value < 0)
-        return -1;
-
-    if (value > 07777)
-        return -1;
-
-    *out = value;
-
-    return 0;
-}
-
 int pxbase_mkdir(int argc, char **argv)
 {
     int opt;
