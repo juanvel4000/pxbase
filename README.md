@@ -38,6 +38,7 @@ pxbase (f.k.a. hbase) aims to provide a core userland utilities set conforming (
 - `head(1)`: display first lines of files
 - `whoami(1)`: print user name or uid
 - `mkfifo(1)`: create named pipes
+- `tee(1)`: duplicate stdin
 
 ## quick start
 

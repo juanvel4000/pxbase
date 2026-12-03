@@ -1,0 +1,28 @@
+.Dd December 2, 2026
+.Dt TEE 1
+.Os
+.Sh NAME
+.Nm tee
+.Nd duplicate stdin
+.Sh SYNOPSIS
+.Nm
+.Op Fl ai
+.Op Ar file ...
+.Sh DESCRIPTION
+.Nm
+copies stdin to stdout and
+.Ar file .
+.Pp
+the options are as follows:
+.Bl -tag -width Ds
+.It Fl a
+append the output to the files
+.It Fl i
+ignore the
+.Dv SIGINT
+signal.
+.El
+.Sh EXIT STATUS
+.Ex -std
+.Sh AUTHORS
+.An juanvel400
