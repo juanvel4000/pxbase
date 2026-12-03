@@ -43,6 +43,7 @@ progs = [
   'whoami',
   'mkfifo',
   'tee',
+  'chroot',
 ]
 
 include = include_directories('include')

@@ -39,6 +39,7 @@ pxbase (f.k.a. hbase) aims to provide a core userland utilities set conforming (
 - `whoami(1)`: print user name or uid
 - `mkfifo(1)`: create named pipes
 - `tee(1)`: duplicate stdin
+- `chroot(8)`: change root directory
 
 ## quick start
 

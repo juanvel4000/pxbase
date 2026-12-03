@@ -1,6 +1,7 @@
 #include <libgen.h>
 #include <pxbase/basename.h>
 #include <pxbase/cat.h>
+#include <pxbase/chroot.h>
 #include <pxbase/common.h>
 #include <pxbase/dirname.h>
 #include <pxbase/echo.h>
@@ -22,6 +23,7 @@
 #include <pxbase/rmdir.h>
 #include <pxbase/sleep.h>
 #include <pxbase/sync.h>
+#include <pxbase/tee.h>
 #include <pxbase/test.h>
 #include <pxbase/touch.h>
 #include <pxbase/true.h>
@@ -42,7 +44,7 @@ struct applet {
 static const struct applet applets[] = {{"[", pxbase_test},
                                         {"basename", pxbase_basename},
                                         {"cat", pxbase_cat},
-                                        {"test", pxbase_test},
+                                        {"chroot", pxbase_chroot},
                                         {"dirname", pxbase_dirname},
                                         {"echo", pxbase_echo},
                                         {"env", pxbase_env},
@@ -63,6 +65,8 @@ static const struct applet applets[] = {{"[", pxbase_test},
                                         {"rmdir", pxbase_rmdir},
                                         {"sleep", pxbase_sleep},
                                         {"sync", pxbase_sync},
+                                        {"tee", pxbase_tee},
+                                        {"test", pxbase_test},
                                         {"touch", pxbase_touch},
                                         {"true", pxbase_true},
                                         {"tty", pxbase_tty},

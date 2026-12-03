@@ -1,0 +1,30 @@
+.Dd December 2, 2026
+.Dt CHROOT 8
+.Os
+.Sh NAME
+.Nm chroot
+.Nd change root directory
+.Sh SYNOPSIS
+.Nm
+.Ar newroot
+.Op Ar command Op Ar arg ...
+.Sh DESCRIPTION
+.Nm
+changes the process' root directory to
+.Ar newroot
+and executes
+.Ar command .
+if
+.Ar command
+is not provided,
+.Nm
+executes an interactive shell
+.Pq Fl i
+using the path in the
+.Ev SHELL
+environment variable, or falls back to
+.Pa /bin/sh .
+.Sh EXIT STATUS
+.Ex -std
+.Sh AUTHORS
+.An juanvel400
