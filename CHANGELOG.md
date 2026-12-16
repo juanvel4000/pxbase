@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - add missing header in `common.c`
 - correct elipsis position in some headers
+- use `Mt` instead of `Aq` for the author's email in all manual pages
 
 ## [0.6.0] - 2026-11-12
 
