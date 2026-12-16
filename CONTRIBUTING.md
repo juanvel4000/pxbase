@@ -32,4 +32,4 @@ pxbase doesn't use GitHub-style pull requests. instead:
 
 ## license
 
-by contributing, you agree your changes are licensed under BSD-3-Clause, matching the rest of the project (see [LICENSE](LICENSE)).
+by contributing, you agree your changes are licensed under BSD-3-Clause, matching the rest of the project (see [LICENSE](./LICENSE)).

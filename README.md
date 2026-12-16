@@ -1,12 +1,10 @@
 # pxbase
 
-POSIX core user utils implementation.
+a collection of core user utilities for POSIX-compatible systems.
 
-pxbase (f.k.a. hbase) aims to provide a core userland utilities set conforming (mostly) to POSIX.1-2008, written in ANSI C against POSIX interfaces.
+pxbase (f.k.a. hbase) is a collection of core userland utilities written in C89, designed to conform to POSIX.1-2008 while featuring common, widespread extensions.
 
-> pxbase includes conventional extensions in utilities and functionality
-
-## currently implemented programs
+## programs
 
 - `yes(1)`: output a string repeatedly
 - `true(1)`: return a successful status code
@@ -22,9 +20,9 @@ pxbase (f.k.a. hbase) aims to provide a core userland utilities set conforming (
 - `sleep(1)`: pause for seconds
 - `tty(1)`: print the name of the terminal connected to stdin
 - `rmdir(1)`: remove empty directories
-- `touch(1)`: update timestamps or create files (unfinished)
+- `touch(1)`: update timestamps or create files
 - `test(1)`: compare and validate values
-- `ls(1)`: list directory contents (unfinished)
+- `ls(1)`: list directory contents
 - `hostname(1)`: set/get the system's hostname
 - `sync(8)`: flush cache
 - `env(1)`: set environment and execute a command, or print environment
@@ -41,24 +39,26 @@ pxbase (f.k.a. hbase) aims to provide a core userland utilities set conforming (
 - `tee(1)`: duplicate stdin
 - `chroot(8)`: change root directory
 
+> the `ls(1)` and `touch(1)` utilities are unfinished, which means that some features specified by the standard are not implemented
+
 ## quick start
 
 ```sh
-meson setup build # setup the project
-meson compile -C build # compile pxbase
-meson install -C build # install pxbase
+meson setup build
+meson compile -C build
+meson install -C build
 ```
 
-> the `pxbase` multicall executable can be enabled via the `-Dmulticall=enabled` flag during `meson setup`
+> a `busybox`-style multicall executable can be enabled via the `-Dmulticall=enabled` flag
 
 ## dependencies
 
 build-time dependencies include
 
 - Meson
-- Ninja
-- a `libc` implementing the required POSIX.1-2008 interfaces
-- a C89-compatible C compiler (e.g. `clang`)
+- a Meson backend (e.g. `ninja`)
+- a POSIX.1-2008-compatible `libc`
+- a C compiler (e.g. `gcc`)
 
 ## building
 
@@ -82,15 +82,19 @@ pxbase exposes several meson build-time options
 
 man pages are installed when documentation is enabled at build-time (`-Ddoc=enabled`).
 
+## known limitations
+
+- POSIX conformance is not validated for most utilities
+- UTF-8/multibyte support has not been tested
+- `ls(1)` and `touch(1)` are incomplete
+
 ## project status
 
-pxbase is in active development and should currently be considered experimental.
-
-the implemented utilities are functional, but POSIX conformance and portability are still being validated. pxbase is not currently recommended as a system utility replacement.
+pxbase is in active development and should currently be considered experimental. known limitations are listed above.
 
 - [CHANGELOG.md](CHANGELOG.md) — release history
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to report bugs and send patches
 
 ## license
 
-[BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](LICENSE).
+[BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](./LICENSE).
