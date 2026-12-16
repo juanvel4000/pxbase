@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - correct elipsis position in some headers
 - use `Mt` instead of `Aq` for the author's email in all manual pages
 - use `.Os pxbase` in all manual pages
+- format all meson files
 
 ## [0.6.0] - 2026-11-12
 

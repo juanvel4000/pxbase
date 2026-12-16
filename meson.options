@@ -1,20 +1,20 @@
 option(
-  'doc',
-  type: 'feature',
-  value: 'enabled',
-  description: 'pxbase documentation.',
+    'doc',
+    type: 'feature',
+    value: 'enabled',
+    description: 'pxbase documentation.',
 )
 
 option(
-  'static',
-  type: 'boolean',
-  value: false,
-  description: 'build statically linked pxbase executables.',
+    'static',
+    type: 'boolean',
+    value: false,
+    description: 'build statically linked pxbase executables.',
 )
 
 option(
-  'multicall',
-  type: 'feature',
-  value: 'disabled',
-  description: 'build a pxbase multicall executable',
+    'multicall',
+    type: 'feature',
+    value: 'disabled',
+    description: 'build a pxbase multicall executable',
 )
