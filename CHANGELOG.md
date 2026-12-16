@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - add a basic `tee` utility
 - add a basic `chroot` utility
 
+### Changed
+
+- install `README.md` and `CHANGELOG.md` in `meson.build`
+
 ### Fixed
 
 - add missing header in `common.c`
