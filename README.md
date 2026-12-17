@@ -38,6 +38,7 @@ pxbase (f.k.a. hbase) is a collection of core userland utilities written in C89,
 - `mkfifo(1)`: create named pipes
 - `tee(1)`: duplicate stdin
 - `chroot(8)`: change root directory
+- `sha256(1)`: compute and check SHA256 digests
 
 > the `ls(1)` and `touch(1)` utilities are unfinished, which means that some features specified by the standard are not implemented
 

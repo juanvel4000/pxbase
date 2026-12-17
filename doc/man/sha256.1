@@ -1,0 +1,37 @@
+.Dd December 17, 2026
+.Dt SHA256 1
+.Os pxbase
+.Sh NAME
+.Nm sha256
+.Nd compute and check SHA256 digests
+.Sh SYNOPSIS
+.Nm
+.Op Fl c Ar check
+.Op Fl s Ar string
+.Op Ar file ...
+.Sh DESCRIPTION
+.Nm
+computes and validates SHA256 digests.
+.Pp
+by default,
+.Nm
+computes checksums for
+.Ar file ,
+if
+.Ar file
+is not specified, read from stdin.
+.Pp
+the options are as follows:
+.Bl -tag -width Bs
+.It Fl c Ar check
+read the
+.Ar check
+file, and validate the checksums specified in it against files.
+.It Fl s Ar string
+compute a checksum for
+.Ar string .
+.El
+.Sh EXIT STATUS
+.Ex -std
+.Sh AUTHORS
+.An juanvel400 Mt me@juanvel400.com

@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - add a basic `tee` utility
 - add a basic `chroot` utility
+- add a basic `sha256` utility
 
 ### Changed
 

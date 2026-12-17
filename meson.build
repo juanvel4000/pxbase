@@ -5,7 +5,7 @@ project(
     default_options: ['warning_level=3', 'c_std=c89', 'werror=true'],
     license_files: ['LICENSE'],
     license: 'BSD-3-Clause',
-    meson_version: '>=1.1',
+    meson_version: '>=1.12',
 )
 
 add_project_arguments('-D_XOPEN_SOURCE=700', language: 'c')
@@ -44,6 +44,7 @@ progs = [
     'mkfifo',
     'tee',
     'chroot',
+    'sha256',
 ]
 
 include = include_directories('include')

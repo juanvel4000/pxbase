@@ -21,6 +21,7 @@
 #include <pxbase/pwd.h>
 #include <pxbase/rm.h>
 #include <pxbase/rmdir.h>
+#include <pxbase/sha256.h>
 #include <pxbase/sleep.h>
 #include <pxbase/sync.h>
 #include <pxbase/tee.h>
@@ -63,6 +64,8 @@ static const struct applet applets[] = {{"[", pxbase_test},
                                         {"pwd", pxbase_pwd},
                                         {"rm", pxbase_rm},
                                         {"rmdir", pxbase_rmdir},
+                                        {"sha256", pxbase_sha256},
+                                        {"sha256sum", pxbase_sha256},
                                         {"sleep", pxbase_sleep},
                                         {"sync", pxbase_sync},
                                         {"tee", pxbase_tee},

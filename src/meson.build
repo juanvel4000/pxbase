@@ -61,3 +61,9 @@ install_symlink(
     install_dir: get_option('bindir'),
     pointing_to: get_option('multicall').enabled() ? 'pxbase' : 'test',
 )
+
+install_symlink(
+    'sha256sum',
+    install_dir: get_option('bindir'),
+    pointing_to: get_option('multicall').enabled() ? 'pxbase' : 'sha256',
+)
