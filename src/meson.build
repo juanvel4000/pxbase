@@ -47,23 +47,27 @@ if get_option('multicall').enabled()
         install: true,
     )
 
-    foreach prog : progs
-        install_symlink(
-            prog,
-            install_dir: get_option('bindir'),
-            pointing_to: 'pxbase',
-        )
-    endforeach
+    if get_option('install_symlinks')
+        foreach prog : progs
+            install_symlink(
+                prog,
+                install_dir: get_option('bindir'),
+                pointing_to: 'pxbase',
+            )
+        endforeach
+    endif
 endif
 
-install_symlink(
-    '[',
-    install_dir: get_option('bindir'),
-    pointing_to: get_option('multicall').enabled() ? 'pxbase' : 'test',
-)
+if get_option('install_symlinks')
+    install_symlink(
+        '[',
+        install_dir: get_option('bindir'),
+        pointing_to: get_option('multicall').enabled() ? 'pxbase' : 'test',
+    )
 
-install_symlink(
-    'sha256sum',
-    install_dir: get_option('bindir'),
-    pointing_to: get_option('multicall').enabled() ? 'pxbase' : 'sha256',
-)
+    install_symlink(
+        'sha256sum',
+        install_dir: get_option('bindir'),
+        pointing_to: get_option('multicall').enabled() ? 'pxbase' : 'sha256',
+    )
+endif

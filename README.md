@@ -67,11 +67,14 @@ build-time dependencies include
 
 pxbase exposes several meson build-time options
 
-| option      | type    | default    | description                                |
-| ----------- | ------- | ---------- | ------------------------------------------ |
-| `doc`       | feature | `enabled`  | pxbase documentation                       |
-| `static`    | boolean | `false`    | build statically linked pxbase executables |
-| `multicall` | feature | `disabled` | build a pxbase multicall executable        |
+| option             | type    | default    | description                                                   |
+| ------------------ | ------- | ---------- | ------------------------------------------------------------- |
+| `doc`              | feature | `enabled`  | pxbase documentation                                          |
+| `static`           | boolean | `false`    | build statically linked pxbase executables                    |
+| `multicall`        | feature | `disabled` | build a pxbase multicall executable                           |
+| `install_symlinks` | boolean | `true`     | install symlinks to the multicall executable if it is enabled |
+
+if `install_symlinks` is `false`, `sha256sum` and `[` are not installed either, even without multicall.
 
 > set with, e.g.:
 >

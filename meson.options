@@ -18,3 +18,10 @@ option(
     value: 'disabled',
     description: 'build a pxbase multicall executable',
 )
+
+option(
+    'install_symlinks',
+    type: 'boolean',
+    value: true,
+    description: 'install symlinks to the multicall executable if it is enabled',
+)
