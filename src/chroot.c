@@ -13,7 +13,7 @@ int pxbase_chroot(int argc, char **argv)
     char *cmd;
     int serrno;
 
-    if (!argc)
+    if (argc != 2)
         pxbase_usage_exit(PXBASE_CHROOT_USAGE_STRING);
 
     if ((env_shell = getenv("SHELL")) != NULL && *env_shell != '\0')
